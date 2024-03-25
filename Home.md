@@ -7,7 +7,7 @@
 | install kubectl in user data | done |  |
 | generate ssh keys via cli itself | done|  |
 | embed terraform commands to the cli | done |  |
-| launch open source k8s single node cluster from cli |  |  |
-| remove minikube support |  |  |
-| add azure cloud support |  |  |
-| add google cloud support |  |  |
+| launch open source k8s single node cluster from cli | pendingg |  |
+| remove minikube support | pending |  |
+| add azure cloud support | pending |  |
+| add google cloud support | pending |  |
